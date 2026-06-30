@@ -1,0 +1,17 @@
+{
+  "name": "marcelo-flow",
+  "owner": {
+    "name": "Marcelo Schild"
+  },
+  "metadata": {
+    "description": "Plan-first software workflow commands and agents.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "feature-flow",
+      "source": "./plugins/feature-flow",
+      "description": "Plan, implement, review, iterate over issues, final review, summarize — with human checkpoints."
+    }
+  ]
+}

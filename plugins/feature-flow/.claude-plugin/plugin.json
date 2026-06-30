@@ -1,0 +1,9 @@
+{
+  "name": "feature-flow",
+  "version": "0.1.0",
+  "description": "Plan-first feature workflow with human checkpoints: plan, implement, review, iterate issues, final review, summary.",
+  "author": {
+    "name": "Marcelo Schild"
+  },
+  "keywords": ["workflow", "planning", "code-review", "agentic"]
+}
